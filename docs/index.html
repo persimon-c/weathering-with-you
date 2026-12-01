@@ -1298,6 +1298,11 @@
         link.addEventListener("click", resumeScrollTracking);
     });
 
+    window.addEventListener("hashchange", () => {
+        const sectionId = window.location.hash.slice(1);
+        clickedSection = linkedSections.find(section => section?.id === sectionId) ?? null;
+        updateCurrentSection();
+    });
     window.addEventListener("scroll", scheduleUpdate, { passive: true });
     window.addEventListener("resize", resumeScrollTracking);
     window.addEventListener("load", scheduleUpdate);
