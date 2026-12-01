@@ -8,9 +8,9 @@ These two data-driven illustrations show how the **3,531 rows** and **21 storm c
 
 ![Geographic Footprint of Train, Validation, and Test](06_ch2_split_maps.png)
 
-* **Left (Train, 2022–2024):** Covers all **253 tiles** across 13 storm clusters.
-* **Middle (Validation, 2025):** Covers **249 tiles** across 5 storm clusters—used to tune settings like the decision threshold $\tau^*$.
-* **Right (Test, 2026):** Covers **192 tiles** across 3 storm clusters—locked away until the final evaluation. Notice that every tile in 2026 was already seen in 2022–2024 training (0 unseen tiles).
+* **Left (Train, 2022–2024):** The training split contains **251 distinct tiles** across 13 storm clusters.
+* **Middle (Validation, 2025):** The validation split contains **217 distinct tiles** across 5 storm clusters. We used this split to tune the decision thresholds.
+* **Right (Test, 2026):** The test split contains **200 distinct tiles** across 3 storm clusters. Every test tile also appeared in training.
 
 ---
 
